@@ -27,6 +27,7 @@
 #include <cstdint>
 #include <cmath>
 
+#define ASTCENC_POPCNT 0
 #ifndef ASTCENC_POPCNT
   #if defined(__POPCNT__)
     #define ASTCENC_POPCNT 1
@@ -43,6 +44,7 @@
   #endif
 #endif
 
+#define ASTCENC_SSE 0
 #ifndef ASTCENC_SSE
   #if defined(__SSE4_2__)
     #define ASTCENC_SSE 42
@@ -55,6 +57,7 @@
   #endif
 #endif
 
+#define ASTCENC_AVX 0
 #ifndef ASTCENC_AVX
   #if defined(__AVX2__)
     #define ASTCENC_AVX 2
